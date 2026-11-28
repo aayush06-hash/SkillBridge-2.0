@@ -29,7 +29,6 @@ def extract_uploaded_resume(uploaded_file):
 
     return text
 
-
-resume_text = extract_resume_text("DATA/resumes/sample_resume.pdf")
-
-print(resume_text)
+if __name__ == "__main__":
+    resume_text = extract_resume_text("DATA/resumes/sample_resume.pdf")
+    print(resume_text)
