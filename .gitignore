@@ -1,0 +1,25 @@
+# Virtual Environments
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Environment Variables
+.env
+
+# IDE Settings
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.log
+
+# Personal Resumes
+DATA/resumes/*
