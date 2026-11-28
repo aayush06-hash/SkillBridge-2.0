@@ -8,6 +8,19 @@ It extracts relevant skills, identifies skill gaps and calculates compatibility 
 
 ---
 
+## Application Preview
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Skill Analysis
+![Skill Analysis](screenshots/skill_analysis.png)
+
+### Internship Matching
+![Internship Matching](screenshots/internship_matching_1.png)
+![Internship Matching](screenshots/internship_matching_2.png)
+![Internship Matching](screenshots/internship_matching_3.png)
+
 ## Problem Statement
 
 Students often struggle to identify internships that match their existing skills. They may also find it difficult to understand which skills they need to develop to become better candidates.
